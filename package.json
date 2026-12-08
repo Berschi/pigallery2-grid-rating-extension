@@ -1,10 +1,9 @@
 {
   "name": "pigallery2-grid-rating-extension",
-  "version": "0.1",
+  "version": "0.2.0",
   "license": "MIT",
   "dependencies": {
-    "lodash": "4.17.21",
-    "pigallery2-extension-kit": "3.0.1"
+    "pigallery2-extension-kit": "3.9.4-edge"
   },
   "devDependencies": {
     "typescript": "5.8.3",
@@ -15,7 +14,9 @@
     "@types/node-geocoder": "4.2.6"
   },
   "scripts": {
-      "build": "tsc"
+    "build": "tsc"
+  },
+  "engines": {
+    "pigallery2": ">=3.0.0-0 <5"
   }
-
 }
